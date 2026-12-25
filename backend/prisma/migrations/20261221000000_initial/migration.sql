@@ -1,0 +1,33 @@
+CREATE TABLE "User" (
+ "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+ "name" TEXT NOT NULL,
+ "email" TEXT NOT NULL,
+ "role" TEXT NOT NULL
+);
+CREATE UNIQUE INDEX "User_email_key" ON "User"("email");
+CREATE TABLE "Property" (
+ "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+ "title" TEXT NOT NULL,
+ "description" TEXT NOT NULL,
+ "city" TEXT NOT NULL,
+ "township" TEXT NOT NULL,
+ "address" TEXT NOT NULL,
+ "purpose" TEXT NOT NULL,
+ "type" TEXT NOT NULL,
+ "price" REAL NOT NULL,
+ "area" INTEGER NOT NULL,
+ "bedrooms" INTEGER,
+ "bathrooms" INTEGER,
+ "status" TEXT NOT NULL DEFAULT 'draft',
+ "reviewReason" TEXT,
+ "ownerId" INTEGER NOT NULL,
+ "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ "updatedAt" DATETIME NOT NULL,
+ CONSTRAINT "Property_ownerId_fkey" FOREIGN KEY ("ownerId") REFERENCES "User" ("id") ON DELETE RESTRICT ON UPDATE CASCADE
+);
+CREATE TABLE "PropertyImage" (
+ "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+ "url" TEXT NOT NULL,
+ "propertyId" INTEGER NOT NULL,
+ CONSTRAINT "PropertyImage_propertyId_fkey" FOREIGN KEY ("propertyId") REFERENCES "Property" ("id") ON DELETE CASCADE ON UPDATE CASCADE
+);

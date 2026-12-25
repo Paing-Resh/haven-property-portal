@@ -1,0 +1,24 @@
+{
+  "name": "property-portal-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/demo-server.js",
+    "start": "node src/start.js",
+    "generate": "prisma generate",
+    "migrate": "prisma migrate deploy",
+    "seed": "node prisma/seed.js",
+    "premigrate": "node -e \"require('node:fs').closeSync(require('node:fs').openSync('portal.db', 'a'))\"",
+    "demo": "node src/demo-server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "@prisma/client": "^7.0.0",
+    "@prisma/adapter-better-sqlite3": "^7.0.0",
+    "better-sqlite3": "^12.0.0"
+  },
+  "devDependencies": {
+    "prisma": "^7.0.0"
+  }
+}

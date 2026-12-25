@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Illustration of a house">
+ <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dce8dc"/><stop offset="1" stop-color="#eff0d9"/></linearGradient></defs>
+ <path fill="url(#sky)" d="M0 0h800v480H0z"/>
+ <circle cx="646" cy="92" r="42" fill="#e4c77d"/>
+ <path fill="#a7bea8" d="M0 300l110-70 92 50 124-93 140 93 137-64 197 91v173H0z"/>
+ <path fill="#6e947e" d="M0 350l130-42 120 32 140-56 150 43 140-38 120 38v153H0z"/>
+ <path fill="#e5d5b2" d="M242 225h315v151H242z"/>
+ <path fill="#36594a" d="M208 231l193-121 193 121z"/>
+ <path fill="#486f5d" d="M401 110l193 121h-35L401 133z"/>
+ <path fill="#789383" d="M270 250h67v65h-67zm190 0h67v65h-67z"/>
+ <path fill="#36594a" d="M365 257h70v119h-70z"/>
+ <path stroke="#e5d5b2" stroke-width="5" d="M303 250v65m-33-32h67m156-33v65m-33-32h67"/>
+ <path fill="#91aa88" d="M0 382q180-45 350 0t450-7v105H0z"/>
+ <path fill="#d5c9a7" d="M365 376h70l65 104H300z"/>
+ <g fill="#54775e"><ellipse cx="145" cy="323" rx="33" ry="65"/><ellipse cx="655" cy="325" rx="38" ry="72"/></g>
+ <path stroke="#36594a" stroke-width="8" d="M145 323v65m510-63v63"/>
+</svg>

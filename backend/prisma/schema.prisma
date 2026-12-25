@@ -1,0 +1,41 @@
+generator client {
+  provider = "prisma-client"
+  output = "../generated/client"
+}
+datasource db {
+  provider = "sqlite"
+}
+model User {
+  id Int @id @default(autoincrement())
+  name String
+  email String @unique
+  role String
+  properties Property[]
+}
+model Property {
+  id Int @id @default(autoincrement())
+  title String
+  description String
+  city String
+  township String
+  address String
+  purpose String
+  type String
+  price Float
+  area Int
+  bedrooms Int?
+  bathrooms Int?
+  status String @default("draft")
+  reviewReason String?
+  ownerId Int
+  owner User @relation(fields:[ownerId],references:[id])
+  images PropertyImage[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+model PropertyImage {
+  id Int @id @default(autoincrement())
+  url String
+  propertyId Int
+  property Property @relation(fields:[propertyId],references:[id],onDelete:Cascade)
+}

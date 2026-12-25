@@ -1,0 +1,12 @@
+{
+  "name": "haven-property-portal",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:api": "npm run dev --prefix backend",
+    "dev:web": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "test": "npm test --prefix frontend && npm test --prefix backend"
+  },
+  "type": "module"
+}

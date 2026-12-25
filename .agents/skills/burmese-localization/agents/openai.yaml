@@ -1,0 +1,4 @@
+interface:
+  display_name: "Burmese Localization"
+  short_description: "Maintain English and Burmese in Property Portal"
+  default_prompt: "Localize the requested Property Portal content into Burmese using the project conventions."
