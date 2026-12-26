@@ -65,3 +65,11 @@ The frontend uses shadcn preset `b6sUdwFcm` and Tailwind CSS 4. Images and some 
 ## Languages
 
 Use the language selector in the header to switch between English and Burmese. The selection is saved in the browser. Interface labels and unchanged seeded listing content are translated. Custom listing titles, descriptions, addresses and user names remain as entered.
+
+## Appearance
+
+Use the sun or moon button in the header to switch themes. The portal follows the device color preference until you choose a theme, then saves your choice in the browser.
+
+### Editing Burmese translations
+
+Edit [frontend/src/locales/my.json](frontend/src/locales/my.json) in a text editor. The `ui` section maps English interface text to Burmese. The other sections contain city and township names, sample property titles and types, and the sample description template. Keep the English keys and the `{township}` and `{type}` placeholders intact. Save as UTF-8 JSON. Vite picks up changes during development.

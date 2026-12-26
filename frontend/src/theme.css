@@ -1,0 +1,119 @@
+.themetoggle {
+ display:inline-grid;
+ place-items:center;
+ width:37px;
+ height:37px;
+ border:1px solid #cbd5c9;
+ border-radius:9px;
+ background:#fff;
+ color:#285642;
+ flex-shrink:0;
+}
+.themetoggle:hover {background:#e8eee2}
+html[data-theme="dark"] {
+ --background:oklch(.19 .018 155);
+ --foreground:oklch(.93 .015 120);
+ --card:oklch(.24 .022 155);
+ --card-foreground:var(--foreground);
+ --popover:var(--card);
+ --popover-foreground:var(--foreground);
+ --primary:oklch(.72 .095 155);
+ --primary-foreground:oklch(.18 .025 155);
+ --secondary:oklch(.30 .025 155);
+ --secondary-foreground:var(--foreground);
+ --muted:var(--secondary);
+ --muted-foreground:oklch(.73 .025 145);
+ --accent:var(--secondary);
+ --accent-foreground:var(--foreground);
+ --border:oklch(.35 .025 155);
+ --input:var(--border);
+ --ring:oklch(.72 .095 155);
+ background:#17231d;
+ color:#e3ebe1;
+}
+html[data-theme="dark"] body {background:#17231d;color:#e3ebe1}
+html[data-theme="dark"] header,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .searchbar,
+html[data-theme="dark"] .detailcols aside,
+html[data-theme="dark"] .editor,
+html[data-theme="dark"] .listingrow,
+html[data-theme="dark"] .stat,
+html[data-theme="dark"] .loginlayout,
+html[data-theme="dark"] .logincard,
+html[data-theme="dark"] .rolequick>button,
+html[data-theme="dark"] .languageswitch,
+html[data-theme="dark"] .themetoggle,
+html[data-theme="dark"] .outline,
+html[data-theme="dark"] .pagination button,
+html[data-theme="dark"] .sort select,
+html[data-theme="dark"] .filterpanel input,
+html[data-theme="dark"] .filterpanel select,
+html[data-theme="dark"] .editorgrid input,
+html[data-theme="dark"] .editorgrid select,
+html[data-theme="dark"] .editorgrid textarea,
+html[data-theme="dark"] .reviewform input,
+html[data-theme="dark"] .workspace select {
+ background:#24352b;
+ color:#e3ebe1;
+ border-color:#405448;
+}
+html[data-theme="dark"] .searchbar label,
+html[data-theme="dark"] .cardfoot,
+html[data-theme="dark"] .facts,
+html[data-theme="dark"] .cities,
+html[data-theme="dark"] .logindemo,
+html[data-theme="dark"] .rolequick {border-color:#405448}
+html[data-theme="dark"] .searchbar input,
+html[data-theme="dark"] .searchbar select,
+html[data-theme="dark"] .cardfoot strong,
+html[data-theme="dark"] .stat strong,
+html[data-theme="dark"] .logindemo button,
+html[data-theme="dark"] .quickicon,
+html[data-theme="dark"] .loginicon,
+html[data-theme="dark"] .navnote,
+html[data-theme="dark"] nav button,
+html[data-theme="dark"] .themetoggle {color:#d6e9d5}
+html[data-theme="dark"] .muted,
+html[data-theme="dark"] .sectionhead p,
+html[data-theme="dark"] .detail p,
+html[data-theme="dark"] .location,
+html[data-theme="dark"] .cardfoot span,
+html[data-theme="dark"] .facts span,
+html[data-theme="dark"] .stat span,
+html[data-theme="dark"] .searchbar label span,
+html[data-theme="dark"] .rolequick>p,
+html[data-theme="dark"] .rolequick small,
+html[data-theme="dark"] .logininput {color:#b0c0b1}
+html[data-theme="dark"] .accent,
+html[data-theme="dark"] .cardbody .eyebrow {color:#a9c5a4}
+html[data-theme="dark"] .citygrid button,
+html[data-theme="dark"] .filterpanel,
+html[data-theme="dark"] .empty,
+html[data-theme="dark"] .loginnotice,
+html[data-theme="dark"] .quickicon,
+html[data-theme="dark"] .loginicon,
+html[data-theme="dark"] .stat.selected,
+html[data-theme="dark"] .rolequick>button:hover,
+html[data-theme="dark"] .themetoggle:hover {
+ background:#304437;
+ border-color:#4b6350;
+ color:#e3ebe1;
+}
+html[data-theme="dark"] .photo {background:#304437}
+html[data-theme="dark"] .tag,
+html[data-theme="dark"] .arrow {background:#304437;color:#e3ebe1}
+html[data-theme="dark"] .logininput {border-color:#405448}
+html[data-theme="dark"] .logininput input {color:#e3ebe1}
+html[data-theme="dark"] .primary {background:#38634a;color:#f3f7ef}
+html[data-theme="dark"] .primary:hover {background:#467555}
+html[data-theme="dark"] .branddot {color:#dfc48c}
+html[data-theme="dark"] nav button.active {color:#d6e9d5}
+@media(max-width:480px) {
+ .nav {height:auto;min-height:64px;flex-wrap:wrap;gap:8px}
+ .nav .brand {font-size:25px}
+ .nav .logo {width:32px;height:32px}
+ .navactions {width:100%;justify-content:flex-end;padding-bottom:10px}
+ .nav nav {top:100%}
+ html[data-theme="dark"] nav.open {background:#24352b}
+}

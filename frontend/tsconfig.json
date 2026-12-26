@@ -1,1 +1,11 @@
-{"compilerOptions":{"baseUrl":".","paths":{"@/*":["./src/*"]},"allowJs":true,"jsx":"react-jsx"},"include":["src"]}
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "allowJs": true,
+    "noEmit": true,
+    "jsx": "react-jsx"
+  },
+  "include": ["src"]
+}

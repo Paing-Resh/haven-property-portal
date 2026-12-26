@@ -9,6 +9,8 @@ import './style.css';
 import {Button} from './components/ui/button';
 import Workspace from './Workspace.jsx';
 import Login from './Login.jsx';
+import ThemeToggle from './ThemeToggle.jsx';
+import './theme.css';
 import {LanguageProvider,LanguageSwitch,useLanguage} from './i18n.jsx';
 
 const money=n=>new Intl.NumberFormat('en-US').format(n);
@@ -143,7 +145,7 @@ function App(){
  return <><header><div className="nav wrap"><button className="brand" onClick={home}><span className="logo"><House size={23} strokeWidth={2.5}/></span> Haven<span className="branddot">.</span></button>
  <button className="hamb" onClick={()=>setMenu(!menu)} aria-label="Toggle navigation">{menu?<X/>:<Menu/>}</button>
  <nav className={menu?'open':''}><button className={view==='home'?'active':''} onClick={home}>{t("Home")}</button><button onClick={()=>{reset();browse('sale','')}}>{t("Buy")}</button><button onClick={()=>{reset();browse('rent','')}}>{t("Rent")}</button><button onClick={()=>{reset();browse('all','')}}>{t("Explore")}</button></nav>
- <div className="navactions"><LanguageSwitch/><button className="navnote" onClick={()=>navigate('workspace')}><Building2 size={16}/> {t("Demo workspace")}</button><Button className="primary signinbtn" onClick={()=>navigate('login')}>{t("Sign in")}</Button></div></div></header>
+ <div className="navactions"><LanguageSwitch/><ThemeToggle/><button className="navnote" onClick={()=>navigate('workspace')}><Building2 size={16}/> {t("Demo workspace")}</button><Button className="primary signinbtn" onClick={()=>navigate('login')}>{t("Sign in")}</Button></div></div></header>
  {view==='login'&&<Login onHome={home} onGuest={()=>browse('all','')} onWorkspace={(role,ownerId)=>navigate('workspace',{role,ownerId})}/>}
  {view==='workspace'&&<Workspace key={demoRole+':'+demoOwnerId} initialRole={demoRole} initialOwnerId={demoOwnerId} records={records} persistProperty={persistProperty} users={users} persistUser={persistUser} connected={connected} onClose={home}/>}
  {view==='home'&&<><section className="hero"><div className="herooverlay"/><div className="wrap herocontent"><div className="kicker"><span/> {t('MYANMAR PROPERTY PORTAL')}</div><h1>{t('Find a place to')}<br/>{t('call')} <em>{t('home.')}</em></h1><p>{t("Discover properties for sale and rent in Yangon and Mandalay.")}</p>{searchbar}</div></section>
